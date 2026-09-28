@@ -2,7 +2,7 @@ annotated-types==0.6.0
 anyio==4.3.0
 asgiref==3.7.2
 bcrypt==4.1.2
-cryptography==43.0.1
+cryptography==50.0.1
 defusedxml==0.7.1
 diff-match-patch==20230430
 Django==5.1.1
